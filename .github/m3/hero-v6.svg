@@ -8,11 +8,11 @@
   <rect x="32" y="108" width="80" height="26" rx="13" fill="#163638" />
   <text x="72" y="125" fill="#2EC7CE" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">Android 11</text>
 
-  <rect x="118" y="108" width="106" height="26" rx="13" fill="#2B2930" />
-  <text x="171" y="125" fill="#CAC4D0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">Linux 3.18.140</text>
+  <rect x="118" y="108" width="106" height="26" rx="13" fill="#1C362E" />
+  <text x="171" y="125" fill="#7FE3BE" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">Linux 3.18.140</text>
 
-  <rect x="230" y="108" width="87" height="26" rx="13" fill="#2B2930" />
-  <text x="273.5" y="125" fill="#CAC4D0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">SM-A600G</text>
+  <rect x="230" y="108" width="87" height="26" rx="13" fill="#1D2F45" />
+  <text x="273.5" y="125" fill="#8AC4FF" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">SM-A600G</text>
 
   <circle cx="552" cy="113" r="10.5" fill="#1E3033" />
   <circle cx="532" cy="91" r="5.5" fill="#8AE0C4" opacity="0.85" />
