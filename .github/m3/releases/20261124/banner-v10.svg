@@ -5,12 +5,12 @@
   <text x="36" y="58" fill="#ECE6F0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">LineageOS 18.1</text>
   <text x="36" y="84" fill="#A9A1B4" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="15" font-weight="400">Samsung Galaxy A6 (2018)</text>
 
-  <rect x="36" y="102" width="91" height="26" rx="13" fill="#163638" />
-  <text x="81.5" y="119" fill="#2EC7CE" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">2026-11-24</text>
-  <rect x="133" y="102" width="108" height="26" rx="13" fill="#1C362E" />
-  <text x="187" y="119" fill="#7FE3BE" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">Initial Release</text>
-  <rect x="247" y="102" width="80" height="26" rx="13" fill="#1D2F45" />
-  <text x="287" y="119" fill="#8AC4FF" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">Android 11</text>
+  <rect x="36" y="102" width="91" height="26" rx="13" fill="#1D2F45" />
+  <text x="81.5" y="119" fill="#8AC4FF" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">2026-11-24</text>
+  <rect x="133" y="102" width="108" height="26" rx="13" fill="#2A361C" />
+  <text x="187" y="119" fill="#BCE37A" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">Initial Release</text>
+  <rect x="247" y="102" width="80" height="26" rx="13" fill="#1C362E" />
+  <text x="287" y="119" fill="#7FE3BE" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">Android 11</text>
   <rect x="333" y="102" width="87" height="26" rx="13" fill="#332946" />
   <text x="376.5" y="119" fill="#D0BCFF" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">SM-A600G</text>
 
