@@ -3,19 +3,19 @@
   <rect width="900" height="162" rx="26" fill="#1D1B20" />
 
   <text x="36" y="64" fill="#ECE6F0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="36" font-weight="700" letter-spacing="-0.5">LineageOS 18.1</text>
-  <text x="36" y="92" fill="#A9A1B4" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="15" font-weight="400">Samsung Galaxy A6 (2018) · Unofficial Release</text>
+  <text x="36" y="92" fill="#A9A1B4" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="15" font-weight="400">Samsung Galaxy A6 (2018)</text>
 
   <rect x="36" y="112" width="94" height="26" rx="13" fill="#163638" />
   <text x="83" y="129" fill="#2EC7CE" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="11.5" font-weight="500" text-anchor="middle">2026-11-24</text>
 
-  <rect x="136" y="112" width="82" height="26" rx="13" fill="#1E352F" />
-  <text x="177" y="129" fill="#8AE0C4" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="11.5" font-weight="500" text-anchor="middle">Enforcing</text>
+  <rect x="136" y="112" width="110" height="26" rx="13" fill="#1E352F" />
+  <text x="191" y="129" fill="#8AE0C4" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="11.5" font-weight="500" text-anchor="middle">Initial Release</text>
 
-  <rect x="224" y="112" width="86" height="26" rx="13" fill="#2B2930" />
-  <text x="267" y="129" fill="#CAC4D0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="11.5" font-weight="500" text-anchor="middle">Android 11</text>
+  <rect x="252" y="112" width="86" height="26" rx="13" fill="#2B2930" />
+  <text x="295" y="129" fill="#CAC4D0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="11.5" font-weight="500" text-anchor="middle">Android 11</text>
 
-  <rect x="316" y="112" width="72" height="26" rx="13" fill="#2B2930" />
-  <text x="352" y="129" fill="#CAC4D0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="11.5" font-weight="500" text-anchor="middle">a6ltedx</text>
+  <rect x="344" y="112" width="72" height="26" rx="13" fill="#2B2930" />
+  <text x="380" y="129" fill="#CAC4D0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="11.5" font-weight="500" text-anchor="middle">a6ltedx</text>
 
   <circle cx="768" cy="116" r="11" fill="#1E3033" />
   <circle cx="746" cy="94" r="5.5" fill="#8AE0C4" opacity="0.85" />
