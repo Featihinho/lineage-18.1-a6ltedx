@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="reqorb" fetch="https://github.com/ReQoRB" />
+  <remote name="reqorb" fetch="https://github.com/Featihinho" />
 
   <!-- Samsung Galaxy A6 SM-A600G (a6ltedx / Exynos 7870) -->
   <project path="device/samsung/a6lte" name="android_device_samsung_a6ltedx" remote="reqorb" revision="lineage-18.1-a6ltedx" />

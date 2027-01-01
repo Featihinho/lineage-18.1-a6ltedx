@@ -1,40 +1,31 @@
-<div align="center">
-  <img src="https://xdaforums.com/proxy.php?image=https%3A%2F%2Fi.imgur.com%2Fk5tUT1V.png&hash=d45b54ad50fa2c2489fe487632e77e5f" alt="LineageOS" width="260" />
-  <h3>LineageOS 18.1 &bull; Samsung Galaxy A6 (2018)</h3>
-  <p>
-    <code>Android 11</code> &bull;
-    <code>Linux 3.18.140</code>
-  </p>
-</div>
+<div align="center"><img src="./.github/m3/hero.svg" width="100%" align="top" alt="LineageOS 18.1" /><img src="./.github/m3/sec-sources.svg" width="100%" align="top" alt="Source Repositories" /><a href="https://github.com/Featihinho/android_kernel_samsung_exynos7870/tree/lineage-18.1-a6ltedx"><img src="./.github/m3/row-kernel.svg" width="100%" align="top" alt="Kernel Source (GPLv2)" /></a><a href="https://github.com/Featihinho/android_device_samsung_a6ltedx/tree/lineage-18.1-a6ltedx"><img src="./.github/m3/row-device.svg" width="100%" align="top" alt="Device Tree" /></a><a href="https://github.com/Featihinho/android_device_samsung_universal7870-common/tree/lineage-18.1-a6ltedx"><img src="./.github/m3/row-common.svg" width="100%" align="top" alt="Common Device Tree" /></a><a href="https://github.com/Featihinho/android_vendor_samsung_a6ltedx/tree/lineage-18.1-a6ltedx"><img src="./.github/m3/row-vendor.svg" width="100%" align="top" alt="Vendor Blobs" /></a><a href="https://github.com/Featihinho/android_vendor_samsung_universal7870-common/tree/lineage-18.1-a6ltedx"><img src="./.github/m3/row-common-vendor.svg" width="100%" align="top" alt="Common Vendor Blobs" /></a><a href="./local_manifests/a6ltedx.xml"><img src="./.github/m3/row-manifest.svg" width="100%" align="top" alt="Local Manifest" /></a><a href="./patches/"><img src="./.github/m3/row-patches.svg" width="100%" align="top" alt="Source Patches" /></a><a href="./apply_patches.sh"><img src="./.github/m3/row-script.svg" width="100%" align="top" alt="Patch Script" /></a></div>
 
----
+<br />
 
-### Source Repositories (`lineage-18.1-a6ltedx`)
+### Build Instructions
 
-| Component | Repository |
-| :--- | :--- |
-| **Kernel Source (GPLv2)** | [ReQoRB/android_kernel_samsung_exynos7870](https://github.com/ReQoRB/android_kernel_samsung_exynos7870/tree/lineage-18.1-a6ltedx) |
-| **Device Tree (SM-A600G)** | [ReQoRB/android_device_samsung_a6ltedx](https://github.com/ReQoRB/android_device_samsung_a6ltedx/tree/lineage-18.1-a6ltedx) |
-| **Common Device Tree** | [ReQoRB/android_device_samsung_universal7870-common](https://github.com/ReQoRB/android_device_samsung_universal7870-common/tree/lineage-18.1-a6ltedx) |
-| **Vendor Blobs (SM-A600G)** | [ReQoRB/android_vendor_samsung_a6ltedx](https://github.com/ReQoRB/android_vendor_samsung_a6ltedx/tree/lineage-18.1-a6ltedx) |
-| **Common Vendor Blobs** | [ReQoRB/android_vendor_samsung_universal7870-common](https://github.com/ReQoRB/android_vendor_samsung_universal7870-common/tree/lineage-18.1-a6ltedx) |
-| **Manifest & Patches** | [`local_manifests/a6ltedx.xml`](local_manifests/a6ltedx.xml) &bull; [`patches/`](patches) &bull; [`apply_patches.sh`](apply_patches.sh) |
-
----
-
-### Reproducing the Build
-
+#### 1. Initialize LineageOS Source
 ```bash
 mkdir -p ~/lineage && cd ~/lineage
-repo init -u [https://github.com/LineageOS/android.git](https://github.com/LineageOS/android.git) -b lineage-18.1 --git-lfs
+repo init -u https://github.com/LineageOS/android.git -b lineage-18.1 --git-lfs
+```
+
+#### 2. Configure Local Manifest & Sync Repositories
+```bash
 mkdir -p .repo/local_manifests
-curl -L -o .repo/local_manifests/a6ltedx.xml \
-  [https://raw.githubusercontent.com/ReQoRB/lineage-18.1-a6ltedx/main/local_manifests/a6ltedx.xml](https://raw.githubusercontent.com/ReQoRB/lineage-18.1-a6ltedx/main/local_manifests/a6ltedx.xml)
+curl -fsSL https://raw.githubusercontent.com/Featihinho/lineage-18.1-a6ltedx/main/local_manifests/a6ltedx.xml \
+  -o .repo/local_manifests/a6ltedx.xml
 repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
+```
 
-git clone [https://github.com/ReQoRB/lineage-18.1-a6ltedx.git](https://github.com/ReQoRB/lineage-18.1-a6ltedx.git) /tmp/lineage-18.1-a6ltedx
-/tmp/lineage-18.1-a6ltedx/apply_patches.sh "$(pwd)"
+#### 3. Apply Required Source Patches
+```bash
+git clone https://github.com/Featihinho/lineage-18.1-a6ltedx.git /tmp/lineage-18.1-a6ltedx
+bash /tmp/lineage-18.1-a6ltedx/apply_patches.sh "$PWD"
+```
 
+#### 4. Start the Build
+```bash
 source build/envsetup.sh
 lunch lineage_a6lte-userdebug
 mka bacon
